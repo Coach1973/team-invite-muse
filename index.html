@@ -519,9 +519,10 @@
   var REPLY_URL = "https://event.bymyway.com/api/team-invite/reply";
 
   var params = new URLSearchParams(window.location.search);
-  var toName = params.get("to") || "";
+  var toName = (params.get("name") || params.get("to") || "").trim().replace(/\s*老師$/, "");
   var guestEl = document.getElementById("guestName");
-  guestEl.textContent = toName ? (toName + " 老師") : "老師";
+  guestEl.textContent = toName ? ("尊敬的" + toName + "老師") : "老師";
+  if (toName) { document.title = toName + "老師，大樹教練團隊邀請函｜30 分鐘合作洽談"; }
 
   var selectedSlot = null;   // {date,start,end,label}
   var useCustomTime = false;
