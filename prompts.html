@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>出圖清單｜30 分鐘合作洽談快速預約（團隊邀請函）</title>
+<style>
+  body{font-family:"PingFang TC","Microsoft JhengHei",sans-serif; font-size:20px; line-height:1.7; color:#3a2c22; background:#fbf5ea; margin:0; padding:32px 20px;}
+  .wrap{max-width:860px; margin:0 auto; background:#fffdf7; border:2px solid #b98a2f; border-radius:12px; padding:32px;}
+  h1{font-family:"Noto Serif TC",serif; font-size:32px; margin-bottom:8px;}
+  h2{font-family:"Noto Serif TC",serif; font-size:26px; margin-top:32px;}
+  code, pre{background:#f6ecda; border-radius:6px;}
+  pre{padding:16px; overflow-x:auto; font-size:16px; white-space:pre-wrap; word-break:break-word;}
+  .item{border-top:2px dashed #e2d4b8; padding-top:20px; margin-top:20px;}
+  .meta{color:#6f5d4c;}
+  img{max-width:100%; border-radius:8px; border:2px solid #e2d4b8;}
+  button{font-size:20px; padding:12px 24px; border-radius:10px; border:2px solid #a93226; background:#a93226; color:#fff; cursor:pointer;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>出圖清單｜30 分鐘合作洽談快速預約（團隊邀請函）</h1>
+  <p>這一頁的性質：一封正式的團隊邀請函，一頁式銷售網頁，邀請教練認識的老師、講師、顧問、企業主撥 30 分鐘聊合作，對方只做一個決定：預約，或婉拒。</p>
+  <p>所以畫風選：溫暖明亮的編輯攝影風，米白、暖棕、香檳金為主，因為要讓人一打開就覺得被重視、被歡迎，同時有團隊正在集結的能量；不走冷調科技風。</p>
+  <p>總共 <strong>2 張</strong>（概念圖，均已由 Muse 直接生成）。另有 2 張真實照片不在本清單內：IMG-001 大樹教練照片、IMG-002 榮樹下榕樹照片，取自榮樹下公開頁面。</p>
+  <p><button type="button" onclick="copyAll()">一鍵複製整份清單</button></p>
+
+  <div id="list">
+    <div class="item">
+      <h2>IMG-003｜加入之後您會得到什麼（橫圖）</h2>
+      <p class="meta">類型：概念｜比例：16:9｜檔名：IMG-003.webp｜參考照片：無</p>
+      <p><img src="images/IMG-003.webp" alt="不同專業背景的朋友圍坐在木桌旁，邊喝咖啡邊討論事情"></p>
+      <p>說明：不同專業背景的朋友圍坐木桌討論，溫暖晨光，象徵加入團隊就是坐到這張桌子旁。</p>
+      <pre>Warm editorial photograph of a diverse group of Taiwanese professionals, teachers and entrepreneurs gathered around a light wooden table in a bright modern meeting space, sharing ideas and laughing together, notebooks and coffee cups on the table, soft warm morning sunlight through large windows, cream and warm brown tones with subtle gold accents, hopeful and welcoming mood, natural faces. No text, no letters, no numbers, no watermark, no logo. Aspect ratio 16:9, widescreen.</pre>
+    </div>
+
+    <div class="item">
+      <h2>IMG-004｜時間線（高峰會意象）</h2>
+      <p class="meta">類型：概念｜比例：16:9｜檔名：IMG-004.webp｜參考照片：無</p>
+      <p><img src="images/IMG-004.webp" alt="一行人背著背包，走向金色日出照亮的山巒"></p>
+      <p>說明：一行人走向金色日出山巒，象徵一起出發、走向同一個方向。</p>
+      <pre>A small group of people walking together toward a bright golden sunrise over gentle mountain ridges, seen from behind, warm dawn light, soft mist in the valley, cream and warm gold tones, sense of setting out together toward a summit, hopeful and uplifting mood, editorial photography style. No text, no letters, no numbers, no watermark, no logo. Aspect ratio 16:9, widescreen.</pre>
+    </div>
+  </div>
+
+  <h2>完整 JSON（image-prompts.json）</h2>
+  <pre id="json-block">[
+  {
+    "id": "IMG-003",
+    "type": "概念",
+    "ratio": "16:9",
+    "prompt": "Warm editorial photograph of a diverse group of Taiwanese professionals, teachers and entrepreneurs gathered around a light wooden table in a bright modern meeting space, sharing ideas and laughing together, notebooks and coffee cups on the table, soft warm morning sunlight through large windows, cream and warm brown tones with subtle gold accents, hopeful and welcoming mood, natural faces. No text, no letters, no numbers, no watermark, no logo. Aspect ratio 16:9, widescreen.",
+    "file": "IMG-003.webp"
+  },
+  {
+    "id": "IMG-004",
+    "type": "概念",
+    "ratio": "16:9",
+    "prompt": "A small group of people walking together toward a bright golden sunrise over gentle mountain ridges, seen from behind, warm dawn light, soft mist in the valley, cream and warm gold tones, sense of setting out together toward a summit, hopeful and uplifting mood, editorial photography style. No text, no letters, no numbers, no watermark, no logo. Aspect ratio 16:9, widescreen.",
+    "file": "IMG-004.webp"
+  }
+]</pre>
+</div>
+<script>
+function copyAll(){
+  var t = document.getElementById("list").innerText + "\n" + document.getElementById("json-block").innerText;
+  navigator.clipboard.writeText(t).then(function(){ alert("已複製整份清單"); });
+}
+</script>
+</body>
+</html>
