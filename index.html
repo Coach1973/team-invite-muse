@@ -122,7 +122,7 @@
         <a class="btn btn-primary" href="#reply" data-mode-link="meet">我想進一步了解<br>（預約 30 分鐘）</a>
         <a class="btn btn-ghost" href="#reply" data-mode-link="decline">現階段先婉拒</a>
       </div>
-      <p class="hero-note">30 秒就知道誰邀您、為什麼；1 分鐘內完成回覆。好與不好，都很好按，不糾纏、不施壓。</p>
+      <p class="hero-note">30 秒就知道誰邀您、為什麼；1 分鐘內完成回覆。好與不好，都很好按，不糾纏、隨緣自在。</p>
     </div>
   </div>
 </section>
@@ -218,7 +218,7 @@
       <div class="stat"><b>39</b><span>位已收錄專家</span><small>顧問師天團</small></div>
       <div class="stat"><b>7</b><span>大跨域專業</span><small>AI・品牌・教育・藝術・財金・永續</small></div>
       <div class="stat"><b>3,600</b><span>位潛在客戶</span><small>6 年走進同一個房間</small></div>
-      <div class="stat"><b>366</b><span>件作品與工具</span><small>大樹入口收錄</small></div>
+      <div class="stat"><b>156</b><span>位連結人才</span><small>人才軍火庫</small></div>
     </div>
 
     <figure class="result-img">
@@ -236,24 +236,24 @@
         <p>邱裕榮與吳大樹主持，專訪企業家與發明家，把一個人的初心說清楚。目標 <strong>100 集、100 位領跑人</strong>；2027 年第五屆 Run for Future 公益路跑，100 家共同發起企業、12,000 位跑者，一起把好事做大。</p>
       </li>
       <li>
-        <h3><a href="https://event.bymyway.com/curated/go/" target="_blank" rel="noopener">大樹入口｜教練所有作品</a></h3>
-        <p>教練 26 年累積的作品、工具與報告，去掉重複共 <strong>366 件</strong>，全部收在同一個入口。這次邀請您加入的，就是這個一直在長大的團隊。</p>
+        <h3><a href="https://event.bymyway.com/curated/run5k/" target="_blank" rel="noopener">五公里公益商業市集｜2027 順發 × 港都公益路跑</a></h3>
+        <p>2027 年 4 月 18 日，高雄港灣文化廊帶（駁二 × 高流），把五公里變成一座公益市集：品牌在這裡被看見、被體驗，也在這裡找到合作夥伴。跑者在跑，家人在逛，企業在成交。</p>
       </li>
     </ul>
   </div>
 </section>
 
-<!-- 3. 加入之後您會得到什麼 -->
+<!-- 3. 我們擁有的資源 -->
 <section id="benefits">
   <div class="wrap">
     <div class="eyebrow">加 入 之 後</div>
-    <h2>您會得到什麼</h2>
+    <h2>我們擁有的資源</h2>
     <p class="lead">不是加入一個群組就沒了下文。這三件事，是我們已經在做的事，您一加入就能接上。</p>
     <div class="cards">
       <div class="card">
         <div class="num" aria-hidden="true">一</div>
         <h3>人才串接</h3>
-        <p>認識並串接團隊裡已經吸引到的優秀人才：39 位專家、7 大領域，需要什麼專業，團隊裡就有人。</p>
+        <p>認識並串接團隊裡已經吸引到的優秀人才：39 位專家、163 位人才，需要什麼專業，團隊裡就有人。</p>
       </div>
       <div class="card">
         <div class="num" aria-hidden="true">二</div>
@@ -268,7 +268,7 @@
     </div>
     <figure class="benefit-img">
       <img data-slot="IMG-003" src="images/IMG-003.webp" alt="不同專業背景的朋友圍坐在木桌旁，邊喝咖啡邊討論事情">
-      <figcaption>一張桌子，五種專業。加入團隊，就是坐到這張桌子旁。</figcaption>
+      <figcaption>一張桌子，多種專業。加入團隊，就是坐到這張桌子旁。</figcaption>
     </figure>
   </div>
 </section>
@@ -589,20 +589,22 @@
     $("slots-loading").hidden = true;
     $("slots-area").hidden = false;
   }
+  /* 教練指定的空檔（2026-11-16）：只顯示這 11 個時段 */
+  var FIXED_SLOTS = [
+    {date:"2026-11-17",start:"11:00",end:"11:30",label:"11/17（二）11:00–11:30"},
+    {date:"2026-11-17",start:"19:30",end:"20:00",label:"11/17（二）19:30–20:00"},
+    {date:"2026-11-17",start:"20:30",end:"21:00",label:"11/17（二）20:30–21:00"},
+    {date:"2026-11-18",start:"10:00",end:"10:30",label:"11/18（三）10:00–10:30"},
+    {date:"2026-11-18",start:"11:00",end:"11:30",label:"11/18（三）11:00–11:30"},
+    {date:"2026-11-18",start:"19:00",end:"19:30",label:"11/18（三）19:00–19:30"},
+    {date:"2026-11-18",start:"21:00",end:"21:30",label:"11/18（三）21:00–21:30"},
+    {date:"2026-11-19",start:"10:00",end:"10:30",label:"11/19（四）10:00–10:30"},
+    {date:"2026-11-19",start:"11:00",end:"11:30",label:"11/19（四）11:00–11:30"},
+    {date:"2026-11-19",start:"19:30",end:"20:30",label:"11/19（四）19:30–20:30"},
+    {date:"2026-11-19",start:"21:00",end:"21:30",label:"11/19（四）21:00–21:30"}
+  ];
   function loadSlots(){
-    var ctrl = new AbortController();
-    var timer = setTimeout(function(){ ctrl.abort(); }, 8000);
-    fetch(SLOTS_URL, { signal: ctrl.signal })
-      .then(function(r){ if(!r.ok){ throw new Error("bad status"); } return r.json(); })
-      .then(function(data){
-        clearTimeout(timer);
-        if(data && data.ok && Array.isArray(data.slots) && data.slots.length){
-          renderSlots(data.slots);
-        } else {
-          showFallback();
-        }
-      })
-      .catch(function(){ clearTimeout(timer); showFallback(); });
+    renderSlots(FIXED_SLOTS);
   }
   loadSlots();
 
